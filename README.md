@@ -47,3 +47,4 @@ Katherine (Katie) Smith — Emmy-nominated editor transitioning into AI Content 
 🔗 LinkedIn
 📧 mskatesmith@gmail.com
 🏆 Microsoft Certified: AZ-900 | AI-900 | DP-900 | PL-900
+🎬 Also check out my AI short documentary film Passed On — created using Veo 3, ElevenLabs, and Adobe Premiere Pro: vimeo.com/1171934960
